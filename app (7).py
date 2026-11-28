@@ -37,31 +37,31 @@ GST_RATE_FIXED = 18.0
 # ============================================
 SEGMENTS = {
     "Home Loan": {
-        "files": {"Level": "HL Level.xlsx", "Reducing": "HL Reducing.xlsx"},
+        "files": {"Level": "Single-Homeloan-Level.xlsx", "Reducing": "Single-Homeloan-Reducing.xlsx"},
         "sa_min": 50000, "sa_max": 6000000, "t_min": 5, "t_max": 25,
     },
     "Lap": {
-        "files": {"Level": "LAP Level.xlsx", "Reducing": "Lap Reducing.xlsx"},
+        "files": {"Level": "Single-Lap-Level.xlsx", "Reducing": "Single-Lap-Reducing.xlsx"},
         "sa_min": 50000, "sa_max": 4000000, "t_min": 2, "t_max": 10,
     },
     "Personal Loan": {
-        "files": {"Level": "PL Level.xlsx", "Reducing": "PL Reducing.xlsx"},
+        "files": {"Level": "Single-Personal-Loan- Level.xlsx", "Reducing": "Single-Personal-Loan- Reducing.xlsx"},
         "sa_min": 25000, "sa_max": 3000000, "t_min": 2, "t_max": 5,
     },
     "Business Loan": {
-        "files": {"Level": "BL Level.xlsx", "Reducing": "BL Reducing.xlsx"},
+        "files": {"Level": "BL- Level.xlsx", "Reducing": "BL- Reducing.xlsx"},
         "sa_min": 50000, "sa_max": 5000000, "t_min": 2, "t_max": 10,
     },
     "Car Loan": {
-        "files": {"Level": "CL Level.xlsx", "Reducing": "CL Reducing.xlsx"},
+        "files": {"Level": "CL- Level.xlsx", "Reducing": "CL-Reducing.xlsx"},
         "sa_min": 100000, "sa_max": 5000000, "t_min": 2, "t_max": 7,
     },
     "Education Loan": {
-        "files": {"Level": "EL Level.xlsx", "Reducing": "EL Reducing.xlsx"},
+        "files": {"Level": "EL- Level.xlsx", "Reducing": "EL- Reducing.xlsx"},
         "sa_min": 25000, "sa_max": 5000000, "t_min": 2, "t_max": 10,
     },
     "Vehicle Loan": {
-        "files": {"Level": "VL FLAT.xlsx", "Reducing": "VL Reducing.xlsx"},
+        "files": {"Level": "VL-Flat.xlsx", "Reducing": "VL-Reducing.xlsx"},
         "sa_min": 25000, "sa_max": 500000, "t_min": 2, "t_max": 5,
     },
 }
