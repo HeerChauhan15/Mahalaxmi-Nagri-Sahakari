@@ -3,7 +3,7 @@ import pandas as pd
 import os
 import re
 
-ORG_NAME = "Mahalaxmi Nagri Sahakari Patsanstha Maryadit"
+
 
 st.set_page_config(
     page_title=f"{ORG_NAME} - GCL Client Calculator",
