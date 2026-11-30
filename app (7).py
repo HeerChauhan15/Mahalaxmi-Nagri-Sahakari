@@ -4,18 +4,16 @@ import os
 import re
 
 
-
 st.set_page_config(
-    page_title=f"{ORG_NAME} - GCL Client Calculator",
+    page_title="GCL Client Calculator",
     page_icon="💰",
     layout="wide"
 )
 
-# Organisation name + calculator title on the UI
+# Calculator title on the UI
 st.markdown(
-    f"""
+    """
     <div style="text-align:center; padding: 10px 0 5px 0;">
-        <h1 style="margin-bottom:0;">🏦 {ORG_NAME}</h1>
         <h2 style="margin-top:5px; color:#555;">💰 GCL Client Calculator</h2>
     </div>
     """,
@@ -174,7 +172,8 @@ def find_sum_assured_columns(df):
         norm = re.sub(r'[\s_\-/]+', '', str(col).lower())
         if sa_col is None and ('sumassured' in norm or 'suminsured' in norm):
             sa_col = col
-        if lo_col is None and ('loanoutstanding' in norm or 'outstandingamount' in norm or 'outstandingloan' in norm
+        if lo_col is None and ('loanoutstanding' in norm or 'outstandingamount' in norm
+                or 'outstandingloan' in norm
                 or norm == 'outstanding' or 'loanos' in norm or norm == 'os'):
             lo_col = col
     return sa_col, lo_col
